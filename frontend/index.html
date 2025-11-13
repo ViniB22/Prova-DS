@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <script src="./assets/js/login.js" defer></script>
+    <title>Home</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./index.html">Home</a>
+            <a href="./public/usuario.html">usuario</a>
+            <a href="./public/produto.html">produto</a>
+            <a href="./public/estoque.html">estoque</a>
+            <a href="./index.html"><button id="logout">LogOut</button></a>
+            <a href="#" id="nome"></a>
+        </nav>
+    </header>
+    <main>
+        <h1>Fazer Login</h1>
+        <div class="box">
+            <h2>informações do Usuario</h2>
+            <label for="email">email</label>
+            <input type="text" id="email" placeholder="Ex.: fulano@gmail.com"><br>
+            <label for="senha">senha</label>
+            <input type="text" id="senha" placeholder="Ex.: 123"><br>
+            <button id="login">Logar</button>
+            <div id="res"></div>
+            <p>Não é um Usuário cadastrado? <a href="./public/usuario.html">Clique aqui!</a></p>
+        </div>
+    </main>
+</body>
+</html>

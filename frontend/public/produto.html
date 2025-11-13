@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/produto.js" defer></script>
+    <title>Produto</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="./usuario.html">usuario</a>
+            <a href="./produto.html">produto</a>
+            <a href="./estoque.html">estoque</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Fazer Cadastro</h1>
+        <div class="box">
+            <h2>Tabela dos Produtos</h2>
+            <div id="resList"></div>
+        </div>
+        <div class="box">
+            <h2>informações do Produto</h2>
+            <label for="nome">nome</label>
+            <input type="text" id="nome" placeholder="Ex.: Bola"><br>
+
+            <label for="marca">marca</label>
+            <input type="text" id="marca" placeholder="Ex.: Nike"><br>
+
+            <label for="quantidade">quantidade</label>
+            <input type="number" id="quantidade" placeholder="Ex.: 2"><br>
+
+            <label for="preco">preço Unitário</label>
+            <input type="number" id="preco" placeholder="Ex.: 2.6"><br>
+            
+            <button id="cadastrar">Cadastrar</button>
+            <div id="resCad"></div>
+        </div>
+        <div class="box">
+            <h2>Procurar Produto</h2>
+            <label for="nomes">nome</label>
+            <input type="text" id="nomes" placeholder="Ex.: Bola"><br>
+            
+            <button id="consultar">Consultar</button>
+            <div id="resCon"></div>
+        </div>
+        <div class="box">
+            <h2>Deletar Produto</h2>
+            <label for="codProduto">Código do Produto</label>
+            <input type="number" id="codProduto" placeholder="Ex.: 1"><br>
+            
+            <button id="apagar">Apagar</button>
+            <div id="resDel"></div>
+        </div>
+        <div class="box">
+            <h2>Atualizar Produto</h2>
+            <label for="codProdutos">Código do Produto</label>
+            <input type="number" id="codProdutos" placeholder="Ex.: 1"><br>
+            
+            <label for="nomess">nome</label>
+            <input type="text" id="nomess" placeholder="Ex.: Bola"><br>
+            
+            <label for="marcas">marca</label>
+            <input type="text" id="marcas" placeholder="Ex.: Nike"><br>
+            
+            <label for="quantidades">quantidade</label>
+            <input type="number" id="quantidades" placeholder="Ex.: 2"><br>
+            
+            <label for="precos">preço Unitário</label>
+            <input type="number" id="precos" placeholder="Ex.: 2.6"><br>
+
+            <button id="atualizar">atualizar</button>
+            <div id="resAtul"></div>
+        </div>
+    </main>
+</body>
+</html>

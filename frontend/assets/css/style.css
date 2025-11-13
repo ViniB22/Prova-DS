@@ -1,0 +1,15 @@
+body{
+    background-color: antiquewhite;
+    color: rgb(56, 50, 44);
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+.box{
+    background-color: rgba(0, 0, 0, 0.116);
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    word-wrap: break-word;
+}
